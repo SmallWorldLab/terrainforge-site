@@ -1,0 +1,43 @@
+.additional-evaluations .section-heading{max-width:850px}
+.evaluation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.evaluation-card{min-width:0;border:1px solid var(--line);border-radius:12px;background:#fff;padding:30px}
+.evaluation-card h3{font-size:25px;margin:8px 0 18px}
+.evaluation-card p{font-size:16px;line-height:1.8;color:#4b596b}
+.evaluation-card strong{color:var(--ink)}
+.evaluation-card .evaluation-kind{font-size:14px;font-weight:650;line-height:1.5;color:var(--accent);margin-bottom:12px}
+.evaluation-card .evaluation-boundary{font-size:14px;line-height:1.75;color:var(--muted);padding-top:16px;border-top:1px solid var(--line);margin-top:20px}
+.screening-update{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.evaluation-table-wrap{min-width:0;overflow-x:auto}
+.evaluation-table{width:100%;border-collapse:collapse;text-align:center;font-size:15px;line-height:1.55}
+.evaluation-table caption{text-align:left;font-size:16px;font-weight:600;padding-bottom:18px;color:var(--ink)}
+.evaluation-table td,.evaluation-table th{padding:14px 9px;border-bottom:1px solid var(--line)}
+.evaluation-table th{font-weight:600}.evaluation-table th:first-child{text-align:left}
+.evaluation-table thead th{font-size:14px;color:var(--muted)}
+.highlight-row{background:#eef7f6;color:var(--accent-dark);font-weight:650}
+.evaluation-card .evaluation-table-note{font-size:14px;color:var(--muted);line-height:1.75;margin:18px 0 0}
+.compact-table{margin-block:20px}.compact-table caption{font-size:14px;padding-bottom:10px}
+.compact-table th:first-child{text-align:center}
+.evaluation-metrics{display:flex;flex-wrap:wrap;gap:22px;margin:24px 0}
+.evaluation-metrics div{display:flex;flex-direction:column;gap:4px}
+.evaluation-metrics strong{font-size:28px;font-weight:650;line-height:1.25}
+.evaluation-metrics small{font-size:16px}.evaluation-metrics span{font-size:14px;color:var(--muted)}
+.evidence-link{font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.evidence-links{display:flex;flex-wrap:wrap;gap:10px 20px}
+.evaluation-source-note{margin:28px 0 0;font-size:14px;text-align:center;color:var(--muted)}
+.hero-chapters button{font-size:14px}.hero-figure .caption-detail{font-size:14px;color:var(--muted);line-height:1.65;margin-top:6px}
+.hero-labels.combined-labels{font-size:14px}
+.manuscript-version{display:inline-block;color:var(--accent-dark);background:#eef7f6;border:1px solid #cce3df;border-radius:20px;font-size:14px;padding:5px 15px;margin:0 0 22px}
+.primary-screening{margin-top:32px}.primary-screening h3{font-size:29px}.primary-screening>.evaluation-table-wrap{margin-top:28px}
+.primary-screening .evaluation-table th:first-child{min-width:190px}.primary-screening .evaluation-table td{white-space:nowrap}
+.screening-definition-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:24px}
+.screening-definition-grid p{font-size:14px;color:var(--muted)}
+.revised-vision-figure{max-width:860px;margin:44px auto 0;padding:22px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.revised-vision-figure img{width:100%;height:auto}.revised-vision-figure figcaption{font-size:14px}
+.supplementary-probes{margin-top:32px;padding:23px 26px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:16px}
+.supplementary-probes summary{cursor:pointer;color:var(--accent);font-weight:600}.supplementary-probes p{color:var(--muted);margin-top:20px}
+@media(max-width:1000px){.screening-update{grid-template-columns:1fr;gap:22px}.nav-wrap nav{gap:16px}}
+@media(max-width:700px){.screening-definition-grid{grid-template-columns:1fr;gap:0}.primary-screening h3{font-size:24px}.revised-vision-figure{padding:12px}.supplementary-probes{padding:20px}.manuscript-version{font-size:14px}}
+@media(max-width:700px){.evaluation-grid{grid-template-columns:1fr;gap:18px}.evaluation-card{padding:24px 20px}.evaluation-card h3{font-size:23px}.evaluation-table{font-size:14px}.evaluation-table td,.evaluation-table th{padding:12px 7px}.evaluation-metrics{gap:18px}.hero-labels.combined-labels{font-size:14px}.hero-chapters button{font-size:14px}.hero-figure .caption-detail{font-size:14px}}
+.hero-figure video.single-frame{border-radius:9px}
+.hero-notes{max-width:780px;margin:14px auto 0;text-align:left;font-size:14px}.hero-notes summary{cursor:pointer;text-align:center;color:var(--accent);font-weight:600}
+.hero-notes dt{font-weight:650;color:var(--ink);margin-top:14px}.hero-notes dd{margin:2px 0 0;line-height:1.7;color:var(--muted)}
