@@ -43,3 +43,5 @@
 .hero-figure video.single-frame{border-radius:9px}
 .hero-notes{max-width:780px;margin:14px auto 0;text-align:left;font-size:14px}.hero-notes summary{cursor:pointer;text-align:center;color:var(--accent);font-weight:600}
 .hero-notes dt{font-weight:650;color:var(--ink);margin-top:14px}.hero-notes dd{margin:2px 0 0;line-height:1.7;color:var(--muted)}
+.lab-brand{display:block;flex:none;padding:4px 0}.lab-brand img{display:block;width:132px;height:auto}.nav-wrap nav{margin-right:0}html{scroll-padding-top:98px}
+@media(max-width:700px){.lab-brand{margin-right:12px}.lab-brand img{width:104px}html{scroll-padding-top:82px}}
